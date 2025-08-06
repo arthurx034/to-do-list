@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Controle de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Playwrite+AU+QLD:wght@100..400&display=swap');
+    </style>
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1>Lista de Tarefas</h1>
+        </header>
+
+        <div id="listaTarefasContainer">
+            <nav>
+                <h2>Gerencie suas tarefas</h2>
+                <p>Adicione, visualize e conclua suas tarefas facilmente.</p>
+            </nav>
+
+            <label for="titulo">Título da Tarefa:</label>
+            <input type="text" id="titulo"><br>
+            <label for="descricao">Descrição da Tarefa:</label>
+            <input type="text" id="descricao"><br>
+            <div id="botoes" onclick="adicionarTarefa()">
+                Adicionar Tarefa
+            </div>
+            <ul id="listaTarefas"></ul>
+        </div>
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Sistema de Controle de Tarefas</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
