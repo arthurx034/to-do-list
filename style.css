@@ -56,8 +56,16 @@ ul {
     padding: 0;
 }
 
+.btnScript {
+    margin-left: .5em;
+}
+
+#form {
+    font-family: 'Times New Roman', Times, serif;
+}
+
 footer {
-    margin-top: 17em;
+    margin-top: 11.5em;
     font-size: 0.8em;
     color: #666;
 }

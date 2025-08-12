@@ -57,13 +57,18 @@ function mostrarTarefas() {
     listaTarefas.innerHTML = "";
 
     for (let i = 0; i < tarefas.length; i++) {
+        let corStatus = tarefas[i].status === "Pendente" ? "orange" : "green";
+        let fontStatus = tarefas[i].status === font
+
         let item = document.createElement("li");
-        item.innerHTML = tarefas[i].titulo + " - " + tarefas[i].descricao + " [" + tarefas[i].status + "]" +
-            `<button onclick="concluir(${i})">Concluir</button>` +
-            `<button onclick="tarefas.splice(${i}, 1); mostrarTarefas();">Excluir</button>` +
-            `<button onclick="editar(${i})">Editar</button>`;
+        item.innerHTML = `${tarefas[i].titulo} - ${tarefas[i].descricao} 
+            [<span style="color:${corStatus}; font-weight:bold;">${tarefas[i].status}</span>]` +
+            `<button class="btnScript" onclick="concluir(${i})">Concluir</button>` +
+            `<button class="btnScript" onclick="tarefas.splice(${i}, 1); mostrarTarefas();">Excluir</button>` +
+            `<button class="btnScript" onclick="editar(${i})">Editar</button>`;
 
         listaTarefas.appendChild(item);
+
         if (tarefas[i].status === "Concluída") {
             item.style.textDecoration = "line-through";
             item.style.color = "gray";
@@ -81,6 +86,7 @@ function mostrarTarefas() {
         limpar.style.marginTop = "2em";
         limpar.style.backgroundColor = "red";
         limpar.style.color = "white";
+        limpar.style.cursor = "pointer"
         listaTarefas.appendChild(limpar);
     }
 }
