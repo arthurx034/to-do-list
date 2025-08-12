@@ -32,10 +32,17 @@
             <div id="botoes" onclick="adicionarTarefa()">
                 Adicionar Tarefa
             </div>
+
+            <!-- Filtro -->
+            <label for="filtroStatus">Filtrar por Status:</label>
+            <select id="filtroStatus" onchange="mostrarTarefas()">
+                <option value="Todos">Todos</option>
+                <option value="Pendente">Pendentes</option>
+                <option value="Concluída">Concluídas</option>
+            </select>
+
             <ul id="listaTarefas"></ul>
         </div>
-
-
     </main>
 
     <footer>
